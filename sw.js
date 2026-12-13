@@ -3,8 +3,8 @@
 const CACHE = 'qbank-study-v1';
 const SHELL = [
   './', './index.html', './manifest.webmanifest',
-  './app/app.css', './app/app.js',
-  './app/icons/icon-192.png', './app/icons/icon-512.png', './app/icons/maskable-512.png', './app/icons/apple-touch-icon.png',
+  './app.css', './app.js',
+  './icon-192.png', './icon-512.png', './maskable-512.png', './apple-touch-icon.png',
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

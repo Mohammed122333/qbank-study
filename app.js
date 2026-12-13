@@ -241,7 +241,7 @@
   function topbar(opts) {
     const left = opts.back
       ? `<button class="icon-btn" data-go="${opts.back}" aria-label="Back" title="Back">${icon('back')}</button>`
-      : `<div class="brand"><img src="app/icons/icon-192.png" alt="">QBank Study</div>`;
+      : `<div class="brand"><img src="icon-192.png" alt="">QBank Study</div>`;
     return `<header class="topbar">${left}${opts.title ? `<div class="title">${esc(opts.title)}</div>` : ''}<div class="spacer"></div>${opts.right || ''}</header>`;
   }
   const navIcons = () => `<button class="icon-btn" data-go="#/search" title="Search questions" aria-label="Search">${icon('search')}</button><button class="icon-btn" data-go="#/stats" title="Statistics" aria-label="Statistics">${icon('chart')}</button><button class="icon-btn" data-go="#/settings" title="Settings" aria-label="Settings">${icon('sliders')}</button>`;
