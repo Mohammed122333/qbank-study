@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QBank Study</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Offline question bank trainer">
+<link rel="icon" type="image/png" href="app/icons/icon-192.png">
+<link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="QBank Study">
+<link rel="stylesheet" href="app/app.css">
+</head>
+<body>
+<div id="app"><div class="boot"><div><div class="spinner"></div>Loading questions…</div></div></div>
+<noscript><p style="padding:20px">QBank Study needs JavaScript.</p></noscript>
+<script src="app/app.js"></script>
+<!-- Built-in question banks (desktop). Missing on the web version: questions are imported there instead. -->
+<script src="data/subjects.js" onerror="window.QB_NO_BUNDLE && QB_NO_BUNDLE()"></script>
+</body>
+</html>
